@@ -19,3 +19,6 @@
  * ref/split-fa-to-msa_in.py
  * msa/run-mafft.sh
  * msa/msa_out-to-consensus.py
+
+# References
+* wooper:/work/taejoon/Microbiome/
